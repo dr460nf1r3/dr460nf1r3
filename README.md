@@ -34,6 +34,7 @@ Some other things I'm working on include:
 
 - [Qhostty](https://github.com/dr460nf1r3/qhostty), a native Qt 6 frontend for [Ghostty](https://ghostty.org) with tight KDE Plasma
   integration.
+- [DragonEye](https://github.com/dr460nf1r3/dragoneye), an Android app for your self-hosted Prometheus, Grafana and Alertmanager stack.
 - [GarudaNG](https://github.com/garuda-linux/garuda-ng), an Angular component library for Garuda Linux.
 - [Garuda Linux start page](https://start.garudalinux.org), a simple general-purpose start page for Garuda Linux users written in Angular.
 - [systemd-claude](https://github.com/dr460nf1r3/systemd-claude), which runs Claude Code inside systemd-nspawn machines with a full KDE
